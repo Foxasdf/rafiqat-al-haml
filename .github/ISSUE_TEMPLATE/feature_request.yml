@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest an improvement, exercise, or translation fix
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Describe your suggestion
+      description: What would make Pregnancy Companion (رفيقة الحمل) better for you?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any relevant trimester, safety consideration, or accessibility note.

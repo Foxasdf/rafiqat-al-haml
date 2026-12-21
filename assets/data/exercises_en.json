@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "w_diaphragmatic_breath",
+    "nameAr": "Diaphragmatic Deep Breathing",
+    "category": "warmup",
+    "shortBenefitAr": "Calms your heart rate and prepares your core and pelvic floor for movement.",
+    "stepsAr": [
+      "Sit tall and comfortably on a sturdy chair or yoga mat.",
+      "Place one hand on your chest and the other along the sides of your ribs.",
+      "Inhale deeply through your nose and let your ribs expand gently outward.",
+      "Exhale slowly through your mouth as if softly blowing out a candle while relaxing your shoulders."
+    ],
+    "breathingInhaleAr": "Calm 4-second inhale as your belly and ribs gently expand.",
+    "breathingExhaleAr": "Slow 6-second exhale without holding your breath.",
+    "safetyTipsAr": [
+      "Keep your neck and jaw relaxed throughout.",
+      "If you feel dizzy, return to natural breathing right away."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive",
+      "flexibility",
+      "laborPrep",
+      "pelvicFloor"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_breathing",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_neck_shoulder_rolls",
+    "nameAr": "Shoulder Rolls & Neck Release",
+    "category": "warmup",
+    "shortBenefitAr": "Eases upper-back and shoulder stiffness from sitting or pregnancy posture changes.",
+    "stepsAr": [
+      "Stand or sit tall with your head balanced comfortably over your shoulders.",
+      "Gently lift your shoulders toward your ears as you inhale.",
+      "Roll them back and down slowly with a deep exhale.",
+      "Complete 5 backward circles, then 5 gentle forward circles."
+    ],
+    "breathingInhaleAr": "Inhale as your shoulders lift gently.",
+    "breathingExhaleAr": "Exhale as you roll them back and soften your chest.",
+    "safetyTipsAr": [
+      "Keep the movement smooth and unhurried with no jerking.",
+      "Avoid tilting your head sharply backward."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive",
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_diaphragmatic_breath",
+    "poseId": "shoulder_rolls",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_march_in_place",
+    "nameAr": "Gentle March in Place",
+    "category": "warmup",
+    "shortBenefitAr": "Boosts circulation and warms your body softly without any impact.",
+    "stepsAr": [
+      "Stand with feet hip-width apart next to a wall or chair for support if needed.",
+      "Lift your right knee then your left knee at a calm, comfortable pace.",
+      "Swing your arms lightly at waist height in rhythm.",
+      "Keep a steady pace that lets you speak comfortably."
+    ],
+    "breathingInhaleAr": "Steady, rhythmic inhale every couple of steps.",
+    "breathingExhaleAr": "Easy, uninterrupted exhale with no gasping.",
+    "safetyTipsAr": [
+      "Avoid lifting your knees too high during the third trimester.",
+      "Set each foot down softly with no jumping or bouncing."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "stayActive",
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_march",
+    "poseId": "standing_march",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "w_seated_march",
+    "nameAr": "Seated Knee Lifts",
+    "category": "warmup",
+    "shortBenefitAr": "A very safe alternative that wakes up your legs with zero pelvic or balance strain.",
+    "stepsAr": [
+      "Sit near the front edge of a sturdy chair with both feet flat on the floor.",
+      "Keep your spine tall and shoulders relaxed.",
+      "Lift one foot a few inches off the floor on an exhale, then lower it.",
+      "Alternate sides at a comfortable, balanced rhythm."
+    ],
+    "breathingInhaleAr": "Inhale as you reset between lifts.",
+    "breathingExhaleAr": "Gentle exhale as you lift each knee.",
+    "safetyTipsAr": [
+      "Keep your back tall and avoid leaning backward when lifting.",
+      "Lower the height if you notice any pulling at the pubic bone."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_ankle_circles",
+    "poseId": "seated_march",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_ankle_circles",
+    "nameAr": "Ankle Circles & Lower-Leg Flow",
+    "category": "warmup",
+    "shortBenefitAr": "Helps ease foot swelling and encourages healthy circulation in your legs.",
+    "stepsAr": [
+      "Sit comfortably on a sturdy chair and lift one foot slightly off the floor.",
+      "Slowly circle your ankle 8 times clockwise.",
+      "Reverse for 8 circles, then switch to the other foot."
+    ],
+    "breathingInhaleAr": "Calm, continuous breathing throughout.",
+    "breathingExhaleAr": "Relaxed exhale while softening your toes.",
+    "safetyTipsAr": [
+      "Especially refreshing in the evening to ease heavy, tired legs."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive",
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_ankle_circle",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_arm_circles_gentle",
+    "nameAr": "Gentle Arm Circles",
+    "category": "warmup",
+    "shortBenefitAr": "Warms up the shoulder joints and opens your chest for deeper breathing.",
+    "stepsAr": [
+      "Stand stably with feet shoulder-width apart, or sit tall.",
+      "Extend your arms out to the sides at a comfortable height below your ears.",
+      "Trace small, calm circles forward for 15 seconds, then backward for 15 seconds."
+    ],
+    "breathingInhaleAr": "Deep inhale that opens across the chest.",
+    "breathingExhaleAr": "Steady exhale with no tension in the neck.",
+    "safetyTipsAr": [
+      "Make the circles smaller if you feel any shoulder discomfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "stayActive",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_neck_shoulder_rolls",
+    "poseId": "arm_circles",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_cat_cow_gentle",
+    "nameAr": "Gentle Cat-Cow",
+    "category": "warmup",
+    "shortBenefitAr": "Mobilizes your spine softly and eases lower-back pressure.",
+    "stepsAr": [
+      "Come onto hands and knees on a comfortable mat (hands under shoulders, knees under hips).",
+      "As you exhale, gently round your mid-back upward and let your head relax.",
+      "As you inhale, return to a neutral flat back and soften your chest forward.",
+      "Avoid deep arching in the lower back and keep the motion smooth and controlled."
+    ],
+    "breathingInhaleAr": "Inhale as you lengthen to a neutral spine and open your chest.",
+    "breathingExhaleAr": "Exhale as you gently hug your belly in and round your upper back.",
+    "safetyTipsAr": [
+      "Place a folded towel under your knees if you feel pressure.",
+      "Avoid letting your belly sag deeply toward the floor in trimesters 2 and 3."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility",
+      "laborPrep"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "cat_cow",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "w_seated_pelvic_tilt",
+    "nameAr": "Seated Pelvic Tilts",
+    "category": "warmup",
+    "shortBenefitAr": "Releases lower-back tightness and builds awareness of safe pelvic alignment.",
+    "stepsAr": [
+      "Sit on a sturdy chair or birth ball with both feet planted firmly.",
+      "On an exhale, gently tuck your tailbone forward to lengthen your lower back.",
+      "On an inhale, slowly return to a tall, neutral posture.",
+      "Repeat smoothly without gripping your thighs or holding your breath."
+    ],
+    "breathingInhaleAr": "Inhale as you return upright.",
+    "breathingExhaleAr": "Exhale with the gentle forward pelvic tilt.",
+    "safetyTipsAr": [
+      "Keep your shoulders steady and let the movement come only from your pelvis."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "laborPrep",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_pelvic_tilt",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_hip_circles_standing",
+    "nameAr": "Standing Gentle Hip Circles",
+    "category": "warmup",
+    "shortBenefitAr": "Lubricates the hip joints and relieves the feeling of pelvic heaviness.",
+    "stepsAr": [
+      "Stand with feet slightly wider than hip-width and knees softly bent.",
+      "Rest your hands on your hips and draw slow, calm circles.",
+      "Continue for 20 seconds in each direction."
+    ],
+    "breathingInhaleAr": "Steady inhale as you circle.",
+    "breathingExhaleAr": "Easy exhale while keeping your jaw and shoulders soft.",
+    "safetyTipsAr": [
+      "Make the circles smaller if you notice any pubic-bone discomfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "stayActive",
+      "flexibility",
+      "laborPrep"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "standing_hip_circles",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "w_wrist_mobility",
+    "nameAr": "Wrist & Hand Warm-Up",
+    "category": "warmup",
+    "shortBenefitAr": "Prepares your wrists for supported moves and helps ease mild hand tingling.",
+    "stepsAr": [
+      "Extend your arms forward comfortably without shrugging your shoulders.",
+      "Circle your wrists slowly 10 times outward and 10 times inward.",
+      "Gently open your fingers wide and softly close them several times."
+    ],
+    "breathingInhaleAr": "Calm, steady breathing.",
+    "breathingExhaleAr": "Exhale as you relax your fingers.",
+    "safetyTipsAr": [
+      "Helpful for easing mild pregnancy fluid retention in the hands."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 30,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "wrist_circles",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_chair_squat",
+    "nameAr": "Chair-Supported Squat",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens thighs and glutes while supporting your pelvis in a safe, symmetrical stance.",
+    "stepsAr": [
+      "Stand in front of a sturdy chair with feet hip-width apart or slightly wider.",
+      "As you inhale, bend your knees and sit your hips back slowly until you lightly tap the chair.",
+      "As you exhale, press through your feet and stand tall without holding your breath."
+    ],
+    "breathingInhaleAr": "Inhale on the way down toward the chair.",
+    "breathingExhaleAr": "Steady exhale as you stand up with a gentle pelvic-floor lift.",
+    "safetyTipsAr": [
+      "Keep your knees tracking in line with your toes.",
+      "Rest a hand on a counter or wall if you want extra balance support."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive",
+      "laborPrep"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_wall_sit_short",
+    "poseId": "chair_squat",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_wall_sit_short",
+    "nameAr": "Gentle Wall Sit",
+    "category": "strength",
+    "shortBenefitAr": "Builds leg strength without stressing your knees or compressing your lower back.",
+    "stepsAr": [
+      "Rest your entire back against a sturdy wall and step your feet slightly forward.",
+      "Slide down only to a comfortable shallow angle — no deep bending required.",
+      "Breathe steadily throughout the hold, then slide back up calmly."
+    ],
+    "breathingInhaleAr": "Calm, continuous inhale.",
+    "breathingExhaleAr": "Slow exhale — never hold your breath during an isometric hold.",
+    "safetyTipsAr": [
+      "If your thighs tire early, simply slide slightly higher up the wall."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 25,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "wall_sit",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_wall_pushup",
+    "nameAr": "Wall Push-Up",
+    "category": "strength",
+    "shortBenefitAr": "Safely strengthens your chest, arms, and shoulder stabilizers.",
+    "stepsAr": [
+      "Face a sturdy wall and place your palms at chest height, slightly wider than shoulders.",
+      "Keep your body in a gentle straight line without arching your lower back.",
+      "Inhale as you bend your elbows and bring your chest softly toward the wall.",
+      "Exhale as you press gently back to the start position."
+    ],
+    "breathingInhaleAr": "Inhale as you lower toward the wall.",
+    "breathingExhaleAr": "Soft exhale as you push back.",
+    "safetyTipsAr": [
+      "Glance at the center of your belly to make sure there is no doming or coning.",
+      "Step your feet closer to the wall to make the move easier."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "w_arm_circles_gentle",
+    "poseId": "wall_pushup",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_incline_pushup_chair",
+    "nameAr": "Incline Push-Up (Chair or Counter)",
+    "category": "strength",
+    "shortBenefitAr": "A slightly stronger upper-body press that still protects your core.",
+    "stepsAr": [
+      "Place your hands firmly on a sturdy table, counter, or chair braced against a wall.",
+      "Step back comfortably while keeping your back long and straight.",
+      "Inhale as you lower your chest slowly, then exhale as you press back up."
+    ],
+    "breathingInhaleAr": "Inhale on the way down.",
+    "breathingExhaleAr": "Exhale as you press up and gently draw your belly inward.",
+    "safetyTipsAr": [
+      "Always make sure the chair or surface cannot slip before leaning into it.",
+      "Switch to wall push-ups if you see any abdominal doming."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 28,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "s_wall_pushup",
+    "poseId": "wall_pushup",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_band_row_seated",
+    "nameAr": "Seated Resistance-Band Row",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your upper back and counters forward-rounded shoulders.",
+    "stepsAr": [
+      "Sit tall and loop a light resistance band around your extended feet or a secure post.",
+      "Hold both ends with shoulders relaxed away from your ears.",
+      "Exhale as you pull your elbows back along your ribs and draw your shoulder blades together.",
+      "Return forward slowly with control on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as your arms extend forward.",
+    "breathingExhaleAr": "Exhale as you row back and squeeze your shoulder blades gently.",
+    "safetyTipsAr": [
+      "Avoid swinging your torso backward as you pull.",
+      "You can use a lighter band or perform the motion without a band."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "resistanceBand"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_bodyweight_scapular_squeeze",
+    "poseId": "seated_row",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_bodyweight_scapular_squeeze",
+    "nameAr": "No-Equipment Shoulder-Blade Squeeze",
+    "category": "strength",
+    "shortBenefitAr": "Supports upright posture and relieves neck fatigue anytime.",
+    "stepsAr": [
+      "Sit or stand tall with arms bent beside you in a relaxed W shape.",
+      "Exhale as you draw your shoulder blades gently together and down for 3 seconds.",
+      "Inhale as you soften and return to the starting position."
+    ],
+    "breathingInhaleAr": "Inhale as you relax.",
+    "breathingExhaleAr": "Exhale during the gentle squeeze between your shoulder blades.",
+    "safetyTipsAr": [
+      "Keep your shoulders low and relaxed — avoid shrugging toward your ears."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_neck_shoulder_rolls",
+    "poseId": "seated_row",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "s_dumbbell_bicep_curl",
+    "nameAr": "Seated Light-Dumbbell Bicep Curl",
+    "category": "strength",
+    "shortBenefitAr": "Builds arm strength to help you carry your baby comfortably.",
+    "stepsAr": [
+      "Sit tall on a sturdy chair holding light dumbbells (1–3 kg) in each hand.",
+      "Keep your elbows close to your sides.",
+      "Exhale as you curl the weights softly toward your shoulders without swinging.",
+      "Lower slowly with control on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as you lower the weights.",
+    "breathingExhaleAr": "Exhale as you curl upward.",
+    "safetyTipsAr": [
+      "Choose a light weight that allows easy, continuous breathing.",
+      "Two small water bottles or bodyweight alone work great too."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_bodyweight_scapular_squeeze",
+    "poseId": "seated_bicep_curl",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_side_lying_clamshell",
+    "nameAr": "Side-Lying Clamshell",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens hip and glute stabilizers to protect your lower back and pelvis.",
+    "stepsAr": [
+      "Lie on your left side with a pillow under your head and optional belly support.",
+      "Bend your knees to about 45 degrees with your feet resting together.",
+      "Exhale as you gently open your top knee without rolling your pelvis backward.",
+      "Close slowly on an inhale, then switch sides after your reps."
+    ],
+    "breathingInhaleAr": "Inhale as the knee lowers.",
+    "breathingExhaleAr": "Exhale as you lift the top knee.",
+    "safetyTipsAr": [
+      "Keep your hips stacked vertically perpendicular to the floor.",
+      "A safe, comfortable alternative to supine floor work in trimesters 2 and 3."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_seated_band_abduction",
+    "poseId": "side_clamshell",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_seated_band_abduction",
+    "nameAr": "Seated Gentle Knee Openers",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your hips symmetrically with zero strain on the pubic joint.",
+    "stepsAr": [
+      "Sit near the front of a sturdy chair with a light band above your knees (or gentle hand resistance).",
+      "Exhale as you slowly press your knees a few inches outward.",
+      "Pause for 2 seconds, then gently return on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as your knees return together.",
+    "breathingExhaleAr": "Exhale as you press them outward.",
+    "safetyTipsAr": [
+      "Stop or shorten the range if you feel any sharp pubic-bone pain."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "seated_clamshell",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_bird_dog_arm_or_leg",
+    "nameAr": "All-Fours Stability (Modified Bird-Dog)",
+    "category": "strength",
+    "shortBenefitAr": "Builds deep core and lower-back stability without abdominal doming.",
+    "stepsAr": [
+      "Start on hands and knees with hands beneath shoulders and knees beneath hips.",
+      "Inhale, then exhale as you reach ONLY your right arm forward — or slide your left leg back.",
+      "Keep your spine and pelvis steady with no tilting or sagging.",
+      "Return slowly and switch sides."
+    ],
+    "breathingInhaleAr": "Inhale when returning to all fours.",
+    "breathingExhaleAr": "Exhale as you extend one limb while gently hugging your belly inward.",
+    "safetyTipsAr": [
+      "Avoid lifting arm and leg together if you feel unsteady or notice belly coning.",
+      "Use arm-only lifts or keep your foot sliding along the floor if your pelvis feels tender."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "w_cat_cow_gentle",
+    "poseId": "bird_dog",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_wall_calf_raise",
+    "nameAr": "Wall-Supported Calf Raise",
+    "category": "strength",
+    "shortBenefitAr": "Activates your lower-leg blood pump to reduce swelling and nighttime cramps.",
+    "stepsAr": [
+      "Stand facing a wall with your fingertips resting gently on it for balance.",
+      "Exhale as you slowly lift both heels off the floor.",
+      "Inhale as you lower your heels softly back down."
+    ],
+    "breathingInhaleAr": "Inhale as your heels lower.",
+    "breathingExhaleAr": "Exhale as you rise up.",
+    "safetyTipsAr": [
+      "Stay close to the wall for steady balance in every trimester."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive",
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_ankle_circles",
+    "poseId": "wall_calf_raise",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "s_supine_glute_bridge",
+    "nameAr": "Supine Glute Bridge (Before Week 16)",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your glutes and lower back — allowed before week 16 only.",
+    "stepsAr": [
+      "Lie on your back on a comfortable mat with knees bent and feet flat.",
+      "Exhale as you press through your feet and lift your hips into a soft straight line.",
+      "Inhale as you roll your spine back down calmly."
+    ],
+    "breathingInhaleAr": "Inhale as you lower down.",
+    "breathingExhaleAr": "Exhale as you lift your hips.",
+    "safetyTipsAr": [
+      "Automatically excluded from week 16 onward to avoid flat supine compression.",
+      "Stop immediately if you feel dizzy, nauseous, or short of breath."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 15,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [
+      "supineFlat"
+    ],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_chair_squat",
+    "poseId": "glute_bridge",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_side_lunge_dynamic",
+    "nameAr": "Dynamic Side Lunge",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens inner and outer thighs when you have no pelvic or hip discomfort.",
+    "stepsAr": [
+      "Stand comfortably and take a moderate step out to the right.",
+      "Bend your right knee while keeping your left leg long and your back upright.",
+      "Push through your right foot back to center, then switch sides."
+    ],
+    "breathingInhaleAr": "Inhale as you step and bend sideways.",
+    "breathingExhaleAr": "Exhale as you press back to center.",
+    "safetyTipsAr": [
+      "Automatically excluded when hip, pelvic, or pubic pain is active."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 26,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [
+      "asymmetricalShear"
+    ],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_chair_squat",
+    "poseId": "chair_squat",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_single_leg_heel_raise",
+    "nameAr": "Single-Leg Heel Raise",
+    "category": "strength",
+    "shortBenefitAr": "Challenges ankle stability and balance before the third trimester.",
+    "stepsAr": [
+      "Stand beside a sturdy surface without relying fully on it.",
+      "Bend your left foot behind you and slowly lift your right heel.",
+      "Lower with control, then switch legs."
+    ],
+    "breathingInhaleAr": "Inhale as you lower.",
+    "breathingExhaleAr": "Exhale as you lift.",
+    "safetyTipsAr": [
+      "Automatically swapped for wall-supported double calf raises from week 24."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 23,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [
+      "balanceRisk"
+    ],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_wall_calf_raise",
+    "poseId": "wall_calf_raise",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_seated_shoulder_press_hold",
+    "nameAr": "Overhead Press Hold (Early Only)",
+    "category": "strength",
+    "shortBenefitAr": "Intended only for pre-pregnancy and early pregnancy before week 20.",
+    "stepsAr": [
+      "Sit tall and press light dumbbells comfortably overhead.",
+      "Keep your ribs stacked and your breathing steady."
+    ],
+    "breathingInhaleAr": "Inhale as you lower.",
+    "breathingExhaleAr": "Exhale as you press upward.",
+    "safetyTipsAr": [
+      "Automatically excluded from week 20 to minimize dizziness and lower-back arching."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 19,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells"
+    ],
+    "safetyFlags": [
+      "overheadLongHold"
+    ],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "gentleStrength"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "s_dumbbell_bicep_curl",
+    "poseId": "seated_bicep_curl",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "pf_kegel_slow_holds",
+    "nameAr": "Kegel: Slow Holds",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Strengthens your pelvic floor and helps reduce urinary leakage during and after pregnancy.",
+    "stepsAr": [
+      "Sit comfortably with your thighs and glutes fully relaxed.",
+      "On an exhale, gently draw your pelvic floor inward and upward.",
+      "Hold for 4 seconds while breathing naturally — never hold your breath.",
+      "Release completely for 5 seconds with a calm inhale."
+    ],
+    "breathingInhaleAr": "Deep inhale paired with a complete pelvic-floor release.",
+    "breathingExhaleAr": "Gentle exhale with a soft inward lift of the pelvic floor.",
+    "safetyTipsAr": [
+      "Avoid clenching your glutes, squeezing your thighs, or holding your breath.",
+      "Full relaxation after every contraction is just as important as the lift."
+    ],
+    "mode": "kegelInterval",
+    "defaultDurationSeconds": 54,
+    "defaultReps": 0,
+    "kegelContractSeconds": 4,
+    "kegelRelaxSeconds": 5,
+    "kegelCycles": 6,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "pelvicFloor",
+      "laborPrep",
+      "stayActive",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "pf_kegel_release_focus",
+    "poseId": "kegel_seated",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "pf_kegel_quick_flicks",
+    "nameAr": "Kegel: Quick Flicks",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Trains your pelvic floor to respond swiftly when coughing, sneezing, or laughing.",
+    "stepsAr": [
+      "Sit tall and comfortably with soft shoulders.",
+      "Gently squeeze and lift your pelvic floor quickly for 1 to 2 seconds.",
+      "Release completely for 3 seconds before the next rep."
+    ],
+    "breathingInhaleAr": "Easy natural inhale during the release.",
+    "breathingExhaleAr": "Short gentle exhale with each quick lift.",
+    "safetyTipsAr": [
+      "Make sure the muscles fully relax between every repetition."
+    ],
+    "mode": "kegelInterval",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "kegelContractSeconds": 2,
+    "kegelRelaxSeconds": 3,
+    "kegelCycles": 8,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "pelvicFloor",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "pf_kegel_slow_holds",
+    "poseId": "kegel_seated",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "pf_kegel_release_focus",
+    "nameAr": "Pelvic Floor Release & Calm Breath",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Prepares your body for birth by practicing complete pelvic-floor relaxation.",
+    "stepsAr": [
+      "Sit comfortably on a chair, soft cushion, or birth ball.",
+      "Engage the pelvic floor very lightly (about 30%) for just 2 seconds.",
+      "With a deep, comforting inhale, let everything soften and melt down for 6 seconds."
+    ],
+    "breathingInhaleAr": "Soft inhale imagining your pelvic floor widening and letting go.",
+    "breathingExhaleAr": "Calm long exhale with only a very gentle engagement.",
+    "safetyTipsAr": [
+      "Especially valuable in the third trimester as birth approaches."
+    ],
+    "mode": "kegelInterval",
+    "defaultDurationSeconds": 48,
+    "defaultReps": 0,
+    "kegelContractSeconds": 2,
+    "kegelRelaxSeconds": 6,
+    "kegelCycles": 6,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "pelvicFloor",
+      "laborPrep",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "kegel_seated",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "pf_tva_connection_breath",
+    "nameAr": "Deep Core Connection Breath",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Gently hugs your baby and supports your lower back without diastasis strain.",
+    "stepsAr": [
+      "Sit tall or stand comfortably beside a wall.",
+      "Inhale and let your ribs and belly relax and expand softly.",
+      "Exhale as you gently lift the pelvic floor and draw your lower belly inward and upward.",
+      "Let everything completely soften on the next inhale."
+    ],
+    "breathingInhaleAr": "Comfortable inhale filling your lower ribs and belly.",
+    "breathingExhaleAr": "Long, calm exhale with gentle deep-core activation.",
+    "safetyTipsAr": [
+      "Keep your spine neutral and avoid aggressively gripping your upper abs."
+    ],
+    "mode": "kegelInterval",
+    "defaultDurationSeconds": 56,
+    "defaultReps": 0,
+    "kegelContractSeconds": 4,
+    "kegelRelaxSeconds": 4,
+    "kegelCycles": 7,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "pelvicFloor",
+      "backPainRelief",
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_diaphragmatic_breath",
+    "poseId": "seated_breathing",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "pf_kegel_ball_awareness",
+    "nameAr": "Birth-Ball Kegel Awareness",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Heightens sensory feedback through gentle contact with the stability ball.",
+    "stepsAr": [
+      "Sit upright on a birth ball with feet wide and firmly grounded.",
+      "Exhale as you gently lift your pelvic floor as if drawing lightly away from the ball.",
+      "Inhale as you release completely and feel yourself settle back onto the ball."
+    ],
+    "breathingInhaleAr": "Deep inhale with a soft release into the ball.",
+    "breathingExhaleAr": "Exhale with a gentle inward lift.",
+    "safetyTipsAr": [
+      "Always place the ball on a non-slip mat near a wall for safety."
+    ],
+    "mode": "kegelInterval",
+    "defaultDurationSeconds": 54,
+    "defaultReps": 0,
+    "kegelContractSeconds": 4,
+    "kegelRelaxSeconds": 5,
+    "kegelCycles": 6,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "stabilityBall"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "pelvicFloor",
+      "laborPrep",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "pf_kegel_slow_holds",
+    "poseId": "ball_circle",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "pf_box_calm_breath",
+    "nameAr": "Deep Relaxation Breathing",
+    "category": "pelvicFloor",
+    "shortBenefitAr": "Soothes tension, supports better sleep, and calms you in every stage.",
+    "stepsAr": [
+      "Sit with comfortable back support or rest on your left side.",
+      "Inhale calmly for 4 seconds.",
+      "Exhale slowly and softly for 6 to 7 seconds.",
+      "Continue at a soothing pace while relaxing your shoulders and hands."
+    ],
+    "breathingInhaleAr": "Soft 4-second inhale.",
+    "breathingExhaleAr": "Longer 6-second exhale to ease stress.",
+    "safetyTipsAr": [
+      "Never hold your breath; keep the flow effortless and smooth."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 60,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "laborPrep",
+      "pelvicFloor"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_breathing",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_thoracic_open_book",
+    "nameAr": "Side-Lying Open Book",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Relieves upper-back stiffness and opens your chest safely away from the belly.",
+    "stepsAr": [
+      "Lie on your left side with knees bent and supported with a pillow.",
+      "Extend both arms stacked together in front of you.",
+      "Exhale as you gently open your top arm up and back, letting your gaze follow.",
+      "Keep your knees and hips still, then inhale to close."
+    ],
+    "breathingInhaleAr": "Inhale as your arm closes.",
+    "breathingExhaleAr": "Exhale as you gently open your chest.",
+    "safetyTipsAr": [
+      "The gentle rotation comes strictly from your upper back — not your belly or waist."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "side_open_book",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "m_seated_chest_opener",
+    "nameAr": "Seated Chest Opener",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Eases rounded shoulders and creates more space for comfortable breathing.",
+    "stepsAr": [
+      "Sit tall and softly interlace your fingers behind your back or rest hands behind your head.",
+      "Inhale as you gently open your chest forward and soften your shoulder blades together.",
+      "Keep your chin level and breathe calmly."
+    ],
+    "breathingInhaleAr": "Deep inhale opening the rib cage.",
+    "breathingExhaleAr": "Gentle exhale letting your shoulders drop.",
+    "safetyTipsAr": [
+      "Avoid pushing your lower back aggressively forward."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_chest_open",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_seated_side_bend",
+    "nameAr": "Seated Gentle Side Bend",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Creates comfortable space along your ribs and belly and releases waist tightness.",
+    "stepsAr": [
+      "Sit tall on a chair or mat with a straight spine.",
+      "Rest your right hand beside you and raise your left arm at a comfortable angle.",
+      "Lean softly to the right for 15 seconds breathing deeply, then switch sides."
+    ],
+    "breathingInhaleAr": "Inhale into the upper ribs to create space.",
+    "breathingExhaleAr": "Steady exhale while keeping the lower shoulder relaxed.",
+    "safetyTipsAr": [
+      "Keep both sitting bones grounded and avoid folding forward."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "seated_side_bend",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_quadruped_rock_back",
+    "nameAr": "All-Fours Gentle Rock-Back",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Opens the hips softly and eases lower-back and hip stiffness.",
+    "stepsAr": [
+      "Start on hands and knees with knees spaced wide enough for your belly.",
+      "Exhale as you glide your hips slowly back toward your heels without forcing.",
+      "Inhale as you shift gently forward over your hands."
+    ],
+    "breathingInhaleAr": "Inhale as you glide forward.",
+    "breathingExhaleAr": "Exhale as you rock back and soften your pelvic floor.",
+    "safetyTipsAr": [
+      "Stop if you feel knee or wrist pressure and add a cushion for comfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility",
+      "laborPrep"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "child_pose",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_standing_pelvic_clock",
+    "nameAr": "Chair-Supported Pelvic Tilts",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Eases lower-back fatigue after standing or walking.",
+    "stepsAr": [
+      "Stand behind a sturdy chair and rest your hands softly on the backrest.",
+      "Gently tilt your pelvis slightly forward and back.",
+      "Continue slowly and smoothly without strain."
+    ],
+    "breathingInhaleAr": "Inhale as your spine lengthens.",
+    "breathingExhaleAr": "Exhale as you softly tuck the pelvis.",
+    "safetyTipsAr": [
+      "Keep a slight softness in your knees — never lock them."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "laborPrep"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "standing_hip_circles",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_band_pull_apart",
+    "nameAr": "Band Pull-Apart",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Strengthens your upper back and opens your chest for upright posture.",
+    "stepsAr": [
+      "Sit tall holding a light resistance band in front of your chest with arms straight.",
+      "Exhale as you draw your hands gently apart and squeeze your shoulder blades.",
+      "Return slowly on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as you return to center.",
+    "breathingExhaleAr": "Exhale as you stretch the band outward.",
+    "safetyTipsAr": [
+      "Keep shoulders relaxed and your neck soft."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "resistanceBand"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "seated_row",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "m_deep_closed_twist",
+    "nameAr": "Deep Seated Spinal Twist",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "A waist mobility move reserved strictly for pre-pregnancy.",
+    "stepsAr": [
+      "Sit tall and rotate your entire torso deeply backward against your hips."
+    ],
+    "breathingInhaleAr": "Inhale to lengthen your spine.",
+    "breathingExhaleAr": "Exhale into the twist.",
+    "safetyTipsAr": [
+      "Automatically excluded during pregnancy from week 12; swapped with Open Book."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 30,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 11,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [
+      "deepTwist"
+    ],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "seated_chest_open",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_prone_cobra_prep",
+    "nameAr": "Prone Chest Lift (Pre-Pregnancy Only)",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "A back-extension move intended strictly before pregnancy.",
+    "stepsAr": [
+      "Lie on your stomach and lift your chest a few inches off the floor as you inhale."
+    ],
+    "breathingInhaleAr": "Inhale as you lift your chest.",
+    "breathingExhaleAr": "Exhale as you lower down.",
+    "safetyTipsAr": [
+      "Automatically excluded throughout pregnancy because prone lying is unsuitable."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 0,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [
+      "prone"
+    ],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_cat_cow_gentle",
+    "poseId": "cat_cow",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "m_standard_crunch",
+    "nameAr": "Standard Abdominal Crunch",
+    "category": "strength",
+    "shortBenefitAr": "Reserved strictly for pre-pregnancy or very early weeks before week 14.",
+    "stepsAr": [
+      "Lie on your back with knees bent and curl your shoulder blades up on an exhale."
+    ],
+    "breathingInhaleAr": "Inhale as you lower down.",
+    "breathingExhaleAr": "Exhale as you lift.",
+    "safetyTipsAr": [
+      "Automatically excluded from week 14 onward to prevent abdominal doming."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 13,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [
+      "coreFlexion"
+    ],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "pf_tva_connection_breath",
+    "poseId": "glute_bridge",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "m_low_jump_jacks",
+    "nameAr": "Light Jumping Jacks (Pre-Pregnancy Only)",
+    "category": "strength",
+    "shortBenefitAr": "Intended only for fitness preparation prior to pregnancy.",
+    "stepsAr": [
+      "Hop lightly to open your legs and arms, then smoothly return together."
+    ],
+    "breathingInhaleAr": "Steady continuous breathing.",
+    "breathingExhaleAr": "Exhale with each movement.",
+    "safetyTipsAr": [
+      "Completely excluded during pregnancy to protect your pelvic floor from high impact."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 30,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 0,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [
+      "highImpactJump"
+    ],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_march_in_place",
+    "poseId": "standing_march",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "lp_ball_hip_circles",
+    "nameAr": "Birth-Ball Hip Circles",
+    "category": "laborPrep",
+    "shortBenefitAr": "Helps open your pelvis, eases lower-back ache, and encourages comfortable baby positioning.",
+    "stepsAr": [
+      "Sit securely on a birth ball with feet planted wider than hip-width.",
+      "Rest your hands on your hips or thighs and trace slow, wide circles.",
+      "Move for 25 seconds in each direction while keeping your pelvic floor relaxed."
+    ],
+    "breathingInhaleAr": "Deep inhale as you glide forward.",
+    "breathingExhaleAr": "Relaxed exhale as you circle back.",
+    "safetyTipsAr": [
+      "Use the ball on a non-slip mat and near a wall for extra stability."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "stabilityBall"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "laborPrep",
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "ball_circle",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "lp_ball_figure_eight",
+    "nameAr": "Birth-Ball Figure-Eights",
+    "category": "laborPrep",
+    "shortBenefitAr": "Balances both sides of your pelvis and wonderfully relieves third-trimester back pressure.",
+    "stepsAr": [
+      "Sit stably on the birth ball with a tall, soft spine.",
+      "Gently guide your hips in a smooth figure-8 pattern.",
+      "Imagine your pelvis widening and softening with each cycle."
+    ],
+    "breathingInhaleAr": "Rhythmic inhale filling your ribs.",
+    "breathingExhaleAr": "Long, soft exhale releasing the pelvis.",
+    "safetyTipsAr": [
+      "Make the motion smaller if you feel any pubic-joint discomfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "stabilityBall"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "laborPrep",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "ball_circle",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "lp_ball_wall_squat",
+    "nameAr": "Birth-Ball Wall Squat",
+    "category": "laborPrep",
+    "shortBenefitAr": "Opens the pelvic outlet and builds thigh strength for active labor.",
+    "stepsAr": [
+      "Position the birth ball between your lower back and a sturdy wall, feet slightly forward.",
+      "Inhale as you roll down smoothly into a comfortable half squat.",
+      "Exhale as you rise calmly back up using your legs."
+    ],
+    "breathingInhaleAr": "Inhale on the way down while relaxing the pelvic floor.",
+    "breathingExhaleAr": "Exhale as you press back up to stand.",
+    "safetyTipsAr": [
+      "Skip deep bending if you have knee or pelvic-joint pain."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "stabilityBall"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "laborPrep",
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_chair_squat",
+    "poseId": "ball_wall_squat",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "lp_supported_deep_squat",
+    "nameAr": "Supported Deep Squat (Chair / Wall)",
+    "category": "laborPrep",
+    "shortBenefitAr": "Helps relax your pelvic floor and gently open your pelvis late in pregnancy.",
+    "stepsAr": [
+      "Stand facing a sturdy chair, hold it firmly, and place feet slightly wider than hips.",
+      "Lower to a depth that feels comfortable — never force it — keeping heels near the floor.",
+      "Take 4 to 5 deep breaths with complete pelvic-floor relaxation, then rise slowly."
+    ],
+    "breathingInhaleAr": "Deep inhale down into the pelvic bowl to soften it.",
+    "breathingExhaleAr": "Long, calm exhale relaxing your jaw and shoulders.",
+    "safetyTipsAr": [
+      "Avoid deep squats if you have severe pubic pain or preterm concerns without doctor guidance."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "laborPrep",
+      "flexibility",
+      "pelvicFloor"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "lp_forward_lean_chair",
+    "poseId": "supported_squat",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "lp_forward_lean_chair",
+    "nameAr": "Chair Forward Lean",
+    "category": "laborPrep",
+    "shortBenefitAr": "Takes baby's weight off your spine and encourages optimal positioning.",
+    "stepsAr": [
+      "Stand in front of a sturdy chair back or table and rest your forearms on it.",
+      "Step your feet slightly back and let your spine lengthen comfortably.",
+      "Gently sway your hips side to side while breathing deeply."
+    ],
+    "breathingInhaleAr": "Deep inhale filling your back and belly.",
+    "breathingExhaleAr": "Long, soft exhale relaxing your neck and shoulders.",
+    "safetyTipsAr": [
+      "Wonderful both for daily relief and during early labor."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "laborPrep",
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "pf_box_calm_breath",
+    "poseId": "forward_lean",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "lp_butterfly_seated",
+    "nameAr": "Gentle Seated Butterfly",
+    "category": "laborPrep",
+    "shortBenefitAr": "Softly stretches the inner thighs and helps prepare your hips for birth.",
+    "stepsAr": [
+      "Sit on a small cushion or folded mat edge to gently elevate your hips.",
+      "Bring the soles of your feet together and let your knees fall open comfortably.",
+      "Support your knees with cushions if needed, and breathe calmly."
+    ],
+    "breathingInhaleAr": "Inhale lengthening your spine.",
+    "breathingExhaleAr": "Exhale softening your thighs and pelvic floor.",
+    "safetyTipsAr": [
+      "Never push your knees downward with your hands — let gravity work gently."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "laborPrep",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "lp_forward_lean_chair",
+    "poseId": "butterfly_pose",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "lp_labor_exhale_wave",
+    "nameAr": "Calm Labor Wave Breath",
+    "category": "laborPrep",
+    "shortBenefitAr": "Trains you to keep your jaw, shoulders, and pelvic floor relaxed through contractions.",
+    "stepsAr": [
+      "Sit comfortably supported or lean against a birth ball or wall.",
+      "Inhale deeply through your nose for 3 to 4 counts.",
+      "Exhale slowly with a quiet, soothing sigh while letting your jaw and hands go limp."
+    ],
+    "breathingInhaleAr": "Calm 4-second inhale.",
+    "breathingExhaleAr": "Long, soft 6 to 8 second exhale.",
+    "safetyTipsAr": [
+      "Remember: a relaxed jaw encourages a relaxed pelvic floor."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 60,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "laborPrep",
+      "pelvicFloor",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_breathing",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_modified_child_pose",
+    "nameAr": "Wide-Knee Resting Child's Pose",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Relieves lower-back tension with generous, cozy space for your belly.",
+    "stepsAr": [
+      "Kneel on a mat with your knees separated wide to the edges of the mat.",
+      "Sink your hips toward your heels and reach your arms forward over a pillow or the mat.",
+      "Rest your forehead or forearms on the pillow and breathe deeply into your back."
+    ],
+    "breathingInhaleAr": "Inhale expanding across your lower back and ribs.",
+    "breathingExhaleAr": "Exhale melting tension from your shoulders and pelvis.",
+    "safetyTipsAr": [
+      "Prop your chest on a pillow or chair during the third trimester for full comfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility",
+      "laborPrep"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "lp_forward_lean_chair",
+    "poseId": "child_pose",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_wall_calf_stretch",
+    "nameAr": "Wall Calf Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Helps ease the common nighttime leg cramps of pregnancy.",
+    "stepsAr": [
+      "Stand facing a wall with palms resting gently at shoulder height.",
+      "Step your right foot comfortably back and press the heel flat into the floor.",
+      "Softly bend the front knee until you feel a mild stretch in the back calf.",
+      "Hold for 20 seconds, then switch legs."
+    ],
+    "breathingInhaleAr": "Deep, comfortable inhale.",
+    "breathingExhaleAr": "Exhale as you soften your shoulders into the stretch.",
+    "safetyTipsAr": [
+      "Keep the stretch gentle — never push into pain."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_ankle_circles",
+    "poseId": "calf_stretch",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_seated_figure_four",
+    "nameAr": "Seated Hip & Glute Stretch (Figure-4)",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Relieves mild sciatica-style tightness and glute tension without lying flat.",
+    "stepsAr": [
+      "Sit tall on a sturdy chair.",
+      "Gently cross your right ankle over your left knee.",
+      "Keep your spine tall and hinge slightly forward only if comfortable.",
+      "Hold for 20 seconds, then switch sides."
+    ],
+    "breathingInhaleAr": "Inhale lengthening your back.",
+    "breathingExhaleAr": "Exhale softening the outer hip.",
+    "safetyTipsAr": [
+      "Skip this stretch if you feel sharp pain in your pubic bone."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "seated_figure_four",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_seated_hamstring_stretch",
+    "nameAr": "Seated Hamstring Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Releases tension along the back of your legs to take strain off your lower back.",
+    "stepsAr": [
+      "Sit near the front edge of a sturdy chair and extend one leg forward, heel down.",
+      "Gently flex your toes toward you while keeping your spine upright.",
+      "Breathe calmly for 20 seconds, then switch legs."
+    ],
+    "breathingInhaleAr": "Steady inhale while sitting tall.",
+    "breathingExhaleAr": "Easy exhale relaxing the leg.",
+    "safetyTipsAr": [
+      "Avoid rounding your back to reach your foot — keep it light and safe."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_ankle_circles",
+    "poseId": "seated_hamstring",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_gentle_neck_stretch",
+    "nameAr": "Gentle Side Neck Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Eases tension headaches and tightness through the neck and shoulders.",
+    "stepsAr": [
+      "Sit comfortably with both shoulders dropped away from your ears.",
+      "Softly tilt your right ear toward your right shoulder without lifting it.",
+      "Hold for 15 seconds with calm breaths, then switch to the left."
+    ],
+    "breathingInhaleAr": "Inhale broadening the chest.",
+    "breathingExhaleAr": "Exhale releasing tension along the neck.",
+    "safetyTipsAr": [
+      "Avoid pulling your head strongly with your hand."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "neck_stretch",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_side_lying_rest",
+    "nameAr": "Left-Side Calm Recovery Rest",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Supports healthy blood flow and closes your session with peaceful rest.",
+    "stepsAr": [
+      "Lie on your left side with a pillow under your head and another between your knees.",
+      "Close your eyes and soften your jaw, shoulders, and hands.",
+      "Take slow, calm breaths and appreciate the work your body did today."
+    ],
+    "breathingInhaleAr": "Slow, deep inhale.",
+    "breathingExhaleAr": "Longer exhale releasing your whole body.",
+    "safetyTipsAr": [
+      "The ideal cool-down and rest position in trimesters 2 and 3."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 60,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "laborPrep",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "pf_box_calm_breath",
+    "poseId": "side_rest",
+    "restSecondsAfter": 5
+  },
+  {
+    "id": "c_seated_upper_back_hug",
+    "nameAr": "Seated Self-Hug Upper-Back Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Opens the space between your shoulder blades after long periods of sitting.",
+    "stepsAr": [
+      "Sit tall and wrap your arms softly around yourself like a gentle hug.",
+      "Exhale as you let your upper back gently broaden forward.",
+      "Take 4 calm breaths, then swap which arm is on top."
+    ],
+    "breathingInhaleAr": "Inhale filling the space between your shoulder blades.",
+    "breathingExhaleAr": "Exhale softening your neck and shoulders.",
+    "safetyTipsAr": [
+      "Keep the stretch gentle with no straining in the neck."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_chest_open",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_ball_back_drape",
+    "nameAr": "Birth-Ball Chest & Back Drape",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Takes weight off your spine and lets your belly rest freely.",
+    "stepsAr": [
+      "Kneel on a soft mat beside your birth ball.",
+      "Rest your arms and upper chest gently over the ball with knees spaced wide.",
+      "Rest your cheek on your forearms and breathe deeply."
+    ],
+    "breathingInhaleAr": "Deep inhale into your lower back.",
+    "breathingExhaleAr": "Relaxing exhale letting the ball carry your weight.",
+    "safetyTipsAr": [
+      "Ensure the ball rests on a non-slip mat so it stays steady."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 50,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "stabilityBall",
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "laborPrep",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "lp_forward_lean_chair",
+    "poseId": "ball_drape",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_sumo_squat_supported",
+    "nameAr": "Supported Wide (Sumo) Squat",
+    "category": "strength",
+    "shortBenefitAr": "Opens the hips and strengthens thighs and glutes in a balanced stance.",
+    "stepsAr": [
+      "Stand beside a sturdy chair with feet slightly wider than shoulders, toes turned softly out.",
+      "Inhale as you bend your knees toward your toes and lower slowly.",
+      "Exhale as you press through your heels and stand tall."
+    ],
+    "breathingInhaleAr": "Inhale downward while relaxing your pelvis.",
+    "breathingExhaleAr": "Exhale upward with a gentle pelvic-floor lift.",
+    "safetyTipsAr": [
+      "Narrow your stance if you feel any pubic-bone discomfort."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "laborPrep",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_chair_squat",
+    "poseId": "supported_squat",
+    "restSecondsAfter": 25
+  },
+  {
+    "id": "s_dumbbell_lateral_raise",
+    "nameAr": "Seated Light Lateral Raise",
+    "category": "strength",
+    "shortBenefitAr": "Builds comfortable shoulder strength for lifting and carrying your baby.",
+    "stepsAr": [
+      "Sit tall holding light dumbbells (1–2 kg) by your sides.",
+      "Exhale as you lift your arms out to shoulder height with softly bent elbows.",
+      "Lower slowly with control on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as your arms lower.",
+    "breathingExhaleAr": "Exhale as they lift.",
+    "safetyTipsAr": [
+      "Do not lift above shoulder height, and stop if your neck feels strained."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_arm_circles_gentle",
+    "poseId": "lateral_raise",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_band_bicep_curl",
+    "nameAr": "Resistance-Band Bicep Curl",
+    "category": "strength",
+    "shortBenefitAr": "Builds arm strength using a light, easy-to-store home band.",
+    "stepsAr": [
+      "Sit on a sturdy chair and anchor the band securely beneath your feet.",
+      "Hold both ends and curl your hands toward your shoulders as you exhale.",
+      "Lower slowly back down on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale on the way down.",
+    "breathingExhaleAr": "Exhale as you curl up.",
+    "safetyTipsAr": [
+      "Ensure the band sits securely under the middle of your feet so it cannot slip."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 12,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "resistanceBand"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_bodyweight_scapular_squeeze",
+    "poseId": "seated_bicep_curl",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_side_leg_lift",
+    "nameAr": "Side-Lying Leg Lift",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens outer-hip stabilizers for steadier walking throughout pregnancy.",
+    "stepsAr": [
+      "Lie on your left side with your bottom knee bent for balance and top leg straight.",
+      "Exhale as you gently lift your top leg a few inches with toes pointing forward.",
+      "Lower slowly on an inhale, then switch sides."
+    ],
+    "breathingInhaleAr": "Inhale on the way down.",
+    "breathingExhaleAr": "Exhale as the leg lifts.",
+    "safetyTipsAr": [
+      "Swap to seated knee openers if you feel hip or pubic-bone pain."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_seated_band_abduction",
+    "poseId": "side_leg_lift",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_chair_hip_hinge",
+    "nameAr": "Gentle Hip Hinge",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your hamstrings and lower back for safer everyday lifting.",
+    "stepsAr": [
+      "Stand with feet hip-width apart and knees softly bent.",
+      "Send your hips backward with a completely flat spine, as if closing a drawer behind you.",
+      "Exhale as you drive through your feet and stand tall."
+    ],
+    "breathingInhaleAr": "Inhale as your hips hinge backward.",
+    "breathingExhaleAr": "Exhale as you rise to standing.",
+    "safetyTipsAr": [
+      "Keep your neck aligned with your spine and avoid rounding or over-arching."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "hip_hinge",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "s_seated_pallof_gentle",
+    "nameAr": "Seated Band Anti-Rotation Press",
+    "category": "strength",
+    "shortBenefitAr": "Safely builds deep core stability with zero crunching or twisting.",
+    "stepsAr": [
+      "Sit sideways on a sturdy chair holding a light anchored band against your chest.",
+      "Exhale as you press your arms gently forward while resisting the sideways pull.",
+      "Return slowly on an inhale, then repeat facing the other side."
+    ],
+    "breathingInhaleAr": "Inhale back toward your chest.",
+    "breathingExhaleAr": "Exhale as you press forward with soft core support.",
+    "safetyTipsAr": [
+      "Use very light resistance and watch that the midline of your belly stays smooth."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "resistanceBand",
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "pf_tva_connection_breath",
+    "poseId": "seated_row",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "m_standing_side_reach",
+    "nameAr": "Supported Standing Side Reach",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Opens your rib cage gently to ease torso tightness in trimesters 2 and 3.",
+    "stepsAr": [
+      "Stand beside a wall or chair with one hand resting for support.",
+      "Raise your other arm softly and reach slightly toward the wall with a long inhale.",
+      "Switch sides gently after 15 seconds."
+    ],
+    "breathingInhaleAr": "Deep inhale into the lengthened ribs.",
+    "breathingExhaleAr": "Relaxed exhale returning upright.",
+    "safetyTipsAr": [
+      "Keep the reach comfortable and stay well balanced."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_side_bend",
+    "poseId": "seated_side_bend",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_ball_seated_bounce_soft",
+    "nameAr": "Ultra-Gentle Birth-Ball Pulse",
+    "category": "laborPrep",
+    "shortBenefitAr": "Soothes lower-back tension softly with zero impact or lifting off the ball.",
+    "stepsAr": [
+      "Sit securely on the birth ball with feet planted firmly on the floor.",
+      "Let your pelvis float smoothly up and down without ever leaving contact with the ball.",
+      "Breathe slowly and keep your shoulders soft."
+    ],
+    "breathingInhaleAr": "Calm, continuous breathing.",
+    "breathingExhaleAr": "Relaxed exhale with a softened jaw.",
+    "safetyTipsAr": [
+      "Keep it very soft and grounded — never bounce off the ball."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "stabilityBall"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "laborPrep",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_pelvic_tilt",
+    "poseId": "ball_circle",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_step_touch_gentle",
+    "nameAr": "Gentle Side Step-Touch",
+    "category": "strength",
+    "shortBenefitAr": "Lightly elevates heart rate while staying comfortably inside the Talk Test.",
+    "stepsAr": [
+      "Stand stably and take a short comfortable step to the right, then bring your left foot in.",
+      "Move back to the left at the same easy pace with gentle arm swings."
+    ],
+    "breathingInhaleAr": "Continuous, comfortable breathing.",
+    "breathingExhaleAr": "Smooth exhale without gasping.",
+    "safetyTipsAr": [
+      "Keep steps small and stop if you notice pelvic or pubic discomfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_seated_march",
+    "poseId": "standing_march",
+    "restSecondsAfter": 15
+  },
+  {
+    "id": "s_dumbbell_row_chair",
+    "nameAr": "Chair-Supported Dumbbell Row",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your mid-back to balance your posture across every trimester.",
+    "stepsAr": [
+      "Stand beside a sturdy chair resting your left hand on it with a flat, gently hinged back.",
+      "Hold a light dumbbell in your right hand and draw your elbow back as you exhale.",
+      "Lower slowly on an inhale, then switch sides."
+    ],
+    "breathingInhaleAr": "Inhale as you lower the weight.",
+    "breathingExhaleAr": "Exhale as you row your elbow back.",
+    "safetyTipsAr": [
+      "Keep your back flat and avoid twisting or holding your breath."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells",
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_bodyweight_scapular_squeeze",
+    "poseId": "chair_row",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "c_doorway_chest_stretch",
+    "nameAr": "Doorway Chest Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Opens tight chest muscles to support deeper breathing in the third trimester.",
+    "stepsAr": [
+      "Stand in a doorway and rest your forearms gently on the frame at shoulder height.",
+      "Take one small step forward until you feel a soft opening across your chest.",
+      "Hold with deep, steady breaths for 30 seconds."
+    ],
+    "breathingInhaleAr": "Deep inhale filling the upper chest.",
+    "breathingExhaleAr": "Slow exhale relaxing your shoulders.",
+    "safetyTipsAr": [
+      "Avoid arching your lower back or pushing too hard."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [
+      "neckShoulders"
+    ],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "m_seated_chest_opener",
+    "poseId": "seated_chest_open",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_seated_trunk_glide",
+    "nameAr": "Seated Gentle Rib Glide",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Releases side-body and waist tension smoothly while seated.",
+    "stepsAr": [
+      "Sit tall with your hands resting comfortably on your thighs.",
+      "Softly glide your rib cage slightly right then left without lifting your hips.",
+      "Move slowly and smoothly while breathing deeply."
+    ],
+    "breathingInhaleAr": "Inhale passing through center.",
+    "breathingExhaleAr": "Exhale gliding gently to each side.",
+    "safetyTipsAr": [
+      "Ideal for quick posture breaks throughout the day."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "seated_side_bend",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_seated_tricep_ext_light",
+    "nameAr": "Seated Light Tricep Kickback",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens the backs of your arms for carrying your baby and lifting a stroller.",
+    "stepsAr": [
+      "Sit on a sturdy chair leaning slightly forward from the hips with a flat back.",
+      "Tuck your elbows close to your sides holding light dumbbells.",
+      "Exhale as you softly straighten your forearms back, then bend slowly on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale as you bend your elbows.",
+    "breathingExhaleAr": "Exhale as you extend back.",
+    "safetyTipsAr": [
+      "Avoid breath-holding or arching your lower back."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells",
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "s_dumbbell_bicep_curl",
+    "poseId": "chair_row",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "m_standing_back_extension_mild",
+    "nameAr": "Wall Posture Alignment",
+    "category": "mobilityPosture",
+    "shortBenefitAr": "Gently resets standing posture to reduce lower-back fatigue.",
+    "stepsAr": [
+      "Stand with your back and head lightly touching a wall, heels a short step forward.",
+      "Softly tuck your chin slightly while letting your shoulders drop.",
+      "Breathe calmly and feel your spine lengthen comfortably."
+    ],
+    "breathingInhaleAr": "Deep inhale into your side ribs.",
+    "breathingExhaleAr": "Slow exhale softening your neck.",
+    "safetyTipsAr": [
+      "Keep your natural gentle lower-back curve — do not flatten forcefully."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 40,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "backPainRelief",
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "wall_sit",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_band_chest_press_seated",
+    "nameAr": "Seated Band Chest Press",
+    "category": "strength",
+    "shortBenefitAr": "Strengthens your chest and shoulders without ever lying flat on your back.",
+    "stepsAr": [
+      "Sit on a sturdy chair and pass a light resistance band across your upper back under your arms.",
+      "Hold both ends at chest level with an upright spine.",
+      "Exhale as you press both hands gently forward, then return slowly on an inhale."
+    ],
+    "breathingInhaleAr": "Inhale returning toward your chest.",
+    "breathingExhaleAr": "Exhale pressing softly forward.",
+    "safetyTipsAr": [
+      "An ideal alternative to flat chest presses after week 16."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 10,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "resistanceBand"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "gentleStrength",
+      "stayActive"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "s_wall_pushup",
+    "poseId": "seated_chest_press",
+    "restSecondsAfter": 20
+  },
+  {
+    "id": "c_kneeling_hip_flexor_gentle",
+    "nameAr": "Supported Half-Kneeling Hip Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Eases tightness at the front of the hip from long hours of sitting.",
+    "stepsAr": [
+      "Come into a cushioned half-kneeling stance beside a sturdy chair for support.",
+      "Gently tilt your pelvis slightly back until you feel a light front-thigh stretch.",
+      "Hold for 20 seconds, then switch sides."
+    ],
+    "breathingInhaleAr": "Steady, calm inhale.",
+    "breathingExhaleAr": "Exhale letting the hip soften.",
+    "safetyTipsAr": [
+      "Swapped automatically for a seated stretch if hip or pubic-joint pain is active."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 45,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 36,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "mat",
+      "chair"
+    ],
+    "safetyFlags": [
+      "asymmetricalShear"
+    ],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "hips"
+    ],
+    "goalTags": [
+      "flexibility",
+      "backPainRelief"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "c_seated_hamstring_stretch",
+    "poseId": "supported_squat",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "c_wrist_forearm_stretch",
+    "nameAr": "Wrist & Forearm Stretch",
+    "category": "cooldownStretch",
+    "shortBenefitAr": "Refreshes hands and wrists after supported moves or daily chores.",
+    "stepsAr": [
+      "Extend your right arm forward with your palm facing outward.",
+      "With your left hand, gently draw your fingers back for 15 seconds with no pain.",
+      "Switch to the other hand."
+    ],
+    "breathingInhaleAr": "Calm inhale.",
+    "breathingExhaleAr": "Exhale relaxing your shoulders.",
+    "safetyTipsAr": [
+      "Avoid over-stretching or sharp wrist discomfort."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "flexibility"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": null,
+    "poseId": "wrist_circles",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "m_seated_toe_taps",
+    "nameAr": "Seated Forward Heel Taps",
+    "category": "warmup",
+    "shortBenefitAr": "A calm warm-up keeping your legs gently moving while comfortably seated.",
+    "stepsAr": [
+      "Sit upright near the front edge of a sturdy chair.",
+      "Extend one leg slightly forward to tap your heel gently on the floor, then return.",
+      "Alternate sides at a relaxed rhythm."
+    ],
+    "breathingInhaleAr": "Steady continuous breathing.",
+    "breathingExhaleAr": "Light exhale with each tap.",
+    "safetyTipsAr": [
+      "Especially comfortable on low-energy days."
+    ],
+    "mode": "timed",
+    "defaultDurationSeconds": 35,
+    "defaultReps": 0,
+    "minWeek": 0,
+    "maxWeek": 42,
+    "allowPrePregnancy": true,
+    "gentleGaqpSafe": true,
+    "requiredEquipment": [
+      "chair"
+    ],
+    "safetyFlags": [],
+    "painCautionAreas": [],
+    "goalTags": [
+      "stayActive"
+    ],
+    "watchOutDoming": false,
+    "easierAlternativeId": "w_ankle_circles",
+    "poseId": "seated_march",
+    "restSecondsAfter": 10
+  },
+  {
+    "id": "s_valsalva_heavy_squat_ref",
+    "nameAr": "Heavy Breath-Holding Squat (Reference)",
+    "category": "strength",
+    "shortBenefitAr": "Educational example of an exercise automatically excluded throughout pregnancy.",
+    "stepsAr": [
+      "Involves lifting very heavy loads while holding the breath (Valsalva maneuver)."
+    ],
+    "breathingInhaleAr": "Excluded: breath-holding is unsafe during pregnancy.",
+    "breathingExhaleAr": "Excluded: use the chair-supported squat with steady exhales instead.",
+    "safetyTipsAr": [
+      "Holding your breath under heavy effort spikes blood pressure and pelvic-floor strain."
+    ],
+    "mode": "reps",
+    "defaultDurationSeconds": 0,
+    "defaultReps": 8,
+    "minWeek": 0,
+    "maxWeek": 0,
+    "allowPrePregnancy": false,
+    "gentleGaqpSafe": false,
+    "requiredEquipment": [
+      "dumbbells"
+    ],
+    "safetyFlags": [
+      "valsalva"
+    ],
+    "painCautionAreas": [
+      "pelvicFloor",
+      "lowerBack"
+    ],
+    "goalTags": [
+      "gentleStrength"
+    ],
+    "watchOutDoming": true,
+    "easierAlternativeId": "s_chair_squat",
+    "poseId": "chair_squat",
+    "restSecondsAfter": 30
+  }
+]

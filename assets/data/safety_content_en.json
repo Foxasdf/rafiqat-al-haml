@@ -1,0 +1,160 @@
+{
+  "disclaimerVersion": "1.0.0",
+  "appTitleEn": "Pregnancy Companion",
+  "medicalDisclaimer": {
+    "title": "Important Medical Notice Before You Begin",
+    "lead": "Pregnancy Companion workouts are designed around general clinical guidance from the American College of Obstetricians and Gynecologists (ACOG), the Canadian Society for Exercise Physiology (CSEP/SOGC), and the Royal College of Obstetricians and Gynaecologists (RCOG), but they do not replace personalized advice from your doctor or midwife.",
+    "points": [
+      "Consult your OB-GYN or midwife before starting any exercise program, especially if you have medical complications or a high-risk pregnancy.",
+      "These sessions are intended for uncomplicated pregnancies at a comfortable moderate intensity where you can speak in full sentences while moving.",
+      "Stop exercising immediately if you notice any unusual symptoms, pain, or dizziness, and seek medical care.",
+      "All of your profile details and pregnancy data stay stored locally on your device and are never sent to any server."
+    ],
+    "checkboxLabel": "I have read and understand this medical notice, and I take responsibility for consulting my doctor before beginning exercise."
+  },
+  "gaqpScreening": {
+    "title": "Quick Pre-Exercise Safety Check",
+    "subtitle": "Answer Yes or No to these questions inspired by the Get Active Questionnaire for Pregnancy (GAQ-P).",
+    "questions": [
+      {
+        "id": "heart_lung",
+        "text": "Has your doctor told you that you have a heart or lung condition, or uncontrolled high blood pressure?"
+      },
+      {
+        "id": "bleeding_previa",
+        "text": "Are you experiencing persistent vaginal bleeding, or placenta previa (low-lying placenta) after week 26?"
+      },
+      {
+        "id": "preterm_cervix",
+        "text": "Do you have a history or risk of preterm labor in this pregnancy, cervical insufficiency, or a cerclage?"
+      },
+      {
+        "id": "multiples_risk",
+        "text": "Are you carrying twins or multiples and been advised by your doctor to limit physical activity?"
+      },
+      {
+        "id": "preeclampsia_growth",
+        "text": "Have you been diagnosed with preeclampsia, restricted fetal growth, or premature rupture of membranes (water breaking)?"
+      },
+      {
+        "id": "other_restriction",
+        "text": "Do you have any other health condition (such as severe anemia, uncontrolled diabetes, or acute bone/joint pain) where your doctor advised against exercise?"
+      }
+    ],
+    "flaggedNotice": {
+      "title": "Your Safety Comes First",
+      "body": "Because you answered Yes to at least one question, we recommend speaking with your doctor before doing physical workouts. Until you have clearance, we will enable gentle breathing and relaxation mode only.",
+      "gentleModeButton": "Start in Gentle Breathing & Relaxation Mode",
+      "doctorClearedButton": "My doctor has already cleared me to exercise"
+    }
+  },
+  "warningSigns": {
+    "title": "Warning Signs — Stop Exercising Immediately",
+    "subtitle": "If you notice any of these signs during or after a session, stop right away, rest on your left side, and contact your doctor:",
+    "signs": [
+      {
+        "id": "bleeding",
+        "title": "Vaginal bleeding or spotting",
+        "detail": "Any vaginal bleeding during or after exercise requires prompt medical evaluation."
+      },
+      {
+        "id": "contractions",
+        "title": "Regular, painful uterine contractions",
+        "detail": "Repeated contractions or cramping that intensify and do not ease with rest."
+      },
+      {
+        "id": "fluid_leak",
+        "title": "Fluid leaking from the vagina",
+        "detail": "Suspected leaking of amniotic fluid, even in small amounts."
+      },
+      {
+        "id": "dizziness",
+        "title": "Dizziness, fainting, or severe headache",
+        "detail": "Lightheadedness, blurred vision, or a sudden unusual headache."
+      },
+      {
+        "id": "chest_pain",
+        "title": "Chest pain or tightness",
+        "detail": "Any chest pain or uncomfortable palpitations require stopping and seeking urgent care."
+      },
+      {
+        "id": "short_breath_rest",
+        "title": "Shortness of breath before starting exertion",
+        "detail": "Noticeable trouble breathing before exercising or breathlessness beyond your usual effort."
+      },
+      {
+        "id": "balance_weakness",
+        "title": "Muscle weakness affecting your balance",
+        "detail": "Sudden heaviness, leg instability, or difficulty standing safely."
+      },
+      {
+        "id": "calf_swelling",
+        "title": "Pain, swelling, or redness in a calf",
+        "detail": "Especially in one leg with local warmth, to rule out a blood clot."
+      },
+      {
+        "id": "fetal_movement",
+        "title": "Noticeably reduced fetal movement",
+        "detail": "In the late second and third trimesters, monitor your baby's movements and check in with your doctor if they change."
+      }
+    ],
+    "emergencyNote": "For severe or urgent symptoms, call emergency services or go to the nearest hospital immediately."
+  },
+  "intensityGuide": {
+    "title": "How to Pace Your Workout Safely",
+    "talkTestTitle": "The Simple Talk Test",
+    "talkTestBody": "Ideal intensity lets you speak a full sentence comfortably while moving. If you start gasping or cannot talk easily, slow down or take a rest.",
+    "rpeTitle": "Perceived Exertion (12 to 14 out of 20)",
+    "rpeBody": "The workout should feel moderate and comfortable with slightly deeper breathing — never exhausting or strained."
+  },
+  "trimesterRules": [
+    {
+      "stageTitle": "Pre-Pregnancy",
+      "weekLabel": "Preparation Phase",
+      "focus": "Build balanced mobility and strength while preparing your back and pelvic floor muscles.",
+      "exclusions": "Keep breathing steady and avoid heavy lifting or breath-holding."
+    },
+    {
+      "stageTitle": "First Trimester",
+      "weekLabel": "Weeks 1 to 13",
+      "focus": "Stay gently active, manage fatigue and nausea, and keep well hydrated.",
+      "exclusions": "High-impact jumping, deep abdominal twists, prone (belly-down) positions, and breath-holding are excluded."
+    },
+    {
+      "stageTitle": "Second Trimester",
+      "weekLabel": "Weeks 14 to 27",
+      "focus": "Strengthen the back and hips, improve posture, and support deep core muscles.",
+      "exclusions": "Direct core flexion (crunches) excluded from week 14, flat supine lying from week 16, long overhead holds from week 20, and unsupported balance drills from week 24."
+    },
+    {
+      "stageTitle": "Third Trimester & Beyond",
+      "weekLabel": "Weeks 28 to 40+",
+      "focus": "Ease lower-back pressure, gently open the hips, use stability-ball comfort moves, and practice labor breathing.",
+      "exclusions": "Chair- or wall-supported movements, watch for abdominal doming (coning), and prioritize full pelvic floor relaxation alongside gentle strengthening."
+    }
+  ],
+  "specialTopics": [
+    {
+      "title": "Preventing Abdominal Doming (Diastasis Care)",
+      "body": "Watch the center of your belly during effort; if you see a vertical ridge or coning down the midline, stop or switch to an easier variation while focusing on a gentle exhale and softly drawing the belly inward."
+    },
+    {
+      "title": "Protecting Your Hips & Pubic Joint (PGP / SPD)",
+      "body": "If you feel hip or pubic bone discomfort, stick to symmetrical movements (such as squats with a comfortable stance) and avoid unsupported single-leg standing or wide lateral steps."
+    },
+    {
+      "title": "Hydration & Avoiding Overheating",
+      "body": "Drink water before, during, and after moving, exercise in a cool, well-ventilated room, and wear comfortable breathable clothing. Pause if you feel overheated."
+    },
+    {
+      "title": "Pelvic Floor: Strength & Relaxation Together",
+      "body": "Daily Kegel practice helps reduce urinary leakage during and after pregnancy. Remember that releasing the muscles completely is just as important as engaging them, especially to prepare for birth."
+    }
+  ],
+  "references": [
+    "ACOG Committee Opinion No. 804: Physical Activity and Exercise During Pregnancy and the Postpartum Period.",
+    "2019 Canadian Guideline for Physical Activity throughout Pregnancy (CSEP / SOGC).",
+    "Get Active Questionnaire for Pregnancy (GAQ-P), Canadian Society for Exercise Physiology.",
+    "RCOG & POGP: Exercise and Pelvic Floor Care in Pregnancy."
+  ]
+}
