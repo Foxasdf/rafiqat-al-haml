@@ -99,6 +99,16 @@ Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [
 2. Open it on your Android device and allow *"Install unknown apps"* for your browser/file manager if prompted.
 3. Choose **English** or **العربية** on first launch and complete the quick safety check.
 
+### Automatic Updates via Obtainium
+
+[![Get it on Obtainium](https://img.shields.io/badge/Obtainium-One--Click%20Install-2E7257?style=for-the-badge)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.rafiqat.pregnancyworkout.rafiqat_al_haml%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FFoxasdf%252Frafiqat-al-haml%2522%252C%2522author%2522%253A%2522Foxasdf%2522%252C%2522name%2522%253A%2522Pregnancy%2520Companion%2522%252C%2522preferredApkIndex%2522%253A0%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522includePrereleases%255C%2522%253Afalse%252C%255C%2522fallbackToOlderReleases%255C%2522%253Atrue%252C%255C%2522filterReleaseTitlesByRegEx%255C%2522%253A%255C%2522%255C%2522%252C%255C%2522filterReleaseNotesByRegEx%255C%2522%253A%255C%2522%255C%2522%252C%255C%2522verifyLatestTag%255C%2522%253Afalse%252C%255C%2522dontSortReleasesList%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Afalse%252C%255C%2522trackOnly%255C%2522%253Afalse%252C%255C%2522versionExtractionRegEx%255C%2522%253A%255C%2522%255C%2522%252C%255C%2522matchGroupToUse%255C%2522%253A%255C%2522%255C%2522%252C%255C%2522versionDetection%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Afalse%252C%255C%2522useVersionCodeAsOSVersion%255C%2522%253Afalse%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522app-.%252A-release%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522invertAPKFilter%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522appName%255C%2522%253A%255C%2522%255C%2522%252C%255C%2522exemptFromBackgroundUpdates%255C%2522%253Afalse%252C%255C%2522skipUpdateNotifications%255C%2522%253Afalse%252C%255C%2522about%255C%2522%253A%255C%2522Calm%252C%2520safe%252C%2520100%2525%2520offline%2520pregnancy%2520workouts%2520in%2520English%2520%2528LTR%2529%2520and%2520Arabic%2520%2528RTL%2529.%255C%2522%257D%2522%257D)
+
+You can also import [`docs/obtainium.json`](docs/obtainium.json) directly inside Obtainium — it enables automatic ABI matching (`app-*-release.apk`).
+
+> **F-Droid & IzzyOnDroid Status:** Fastlane metadata ([`fastlane/metadata/android/`](fastlane/metadata/android/)), `dependenciesInfo` stripping, unsigned reproducible build support, and submission drafts ([`docs/publishing/`](docs/publishing/)) are prepared in this repo. Listings on IzzyOnDroid and F-Droid are pending submission after the permanently signed `v1.0.2` release.
+>
+> *Note for existing `v1.0.0` / `v1.0.1` installs:* Early preview APKs were signed with the Android debug keystore. Updating to the upcoming `v1.0.2` release (signed with a permanent release key) will require a one-time uninstall and reinstall.
+
 ---
 
 ## Support the Developer
@@ -151,7 +161,7 @@ flutter build apk --release --split-per-abi
 
 Output APKs appear in `build/app/outputs/flutter-apk/`.
 
-> **Note:** `android/app/build.gradle.kts` currently uses the default `debug` signing config for sideloadable preview/release APKs. Configure your own upload keystore before publishing to Google Play.
+> **Release Signing:** `android/app/build.gradle.kts` reads `android/key.properties` (or `KEYSTORE_PATH`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD` environment variables) and **never falls back to the debug keystore**. Without signing credentials, Gradle emits unsigned release APKs ready for F-Droid and IzzyOnDroid reproducible-build verification. Google Play's encrypted `DEPENDENCY_INFO_BLOCK` is disabled via `dependenciesInfo { includeInApk = false; includeInBundle = false }`. See [`docs/publishing/RELEASE_CHECKLIST.md`](docs/publishing/RELEASE_CHECKLIST.md) for signing and submission steps.
 
 ---
 
@@ -168,7 +178,11 @@ assets/
   fonts/                   # Bundled Cairo font (SIL OFL)
 docs/
   branding/                # Custom botanical app icon (512px store & 256px rounded README)
+  obtainium.json           # Importable Obtainium app configuration
+  publishing/              # F-Droid recipe draft, IzzyOnDroid RFP draft & release checklist
   screenshots/play-phone/
+fastlane/
+  metadata/android/        # Store listings, changelogs, icon & screenshots (en-US, ar)
 lib/
   core/                    # Theme tokens, router, external links, reminders, audio, widgets
   data/                    # Drift SQLite schema v2, repositories, bundled asset loader

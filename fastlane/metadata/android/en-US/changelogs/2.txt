@@ -1,0 +1,3 @@
+• New custom botanical lotus sprout app icon matching the app's sage and cream palette.
+• Full Android adaptive icon, round icon, and Android 13+ Material You monochrome themed icon support.
+• Updated store and README branding assets.

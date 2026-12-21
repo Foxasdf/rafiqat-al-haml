@@ -1,0 +1,119 @@
+# Draft F-Droid metadata recipe for fdroiddata (remove comments before submitting MR).
+# Reference: https://gitlab.com/fdroid/fdroiddata
+# Target filename in fdroiddata: metadata/com.rafiqat.pregnancyworkout.rafiqat_al_haml.yml
+#
+# Notes before opening the Merge Request:
+# 1. Replace <V1_0_2_TAG_COMMIT_OR_TAG> with the signed v1.0.2 release tag once created
+#    (v1.0.2 includes dependenciesInfo { includeInApk = false }, Fastlane metadata,
+#     optional release signing, and the split-per-abi versionCodeOverride fix).
+# 2. If building from Flutter 3.32.8 on F-Droid servers, confirm whether fdroidserver
+#    flags eu.simonbinder:sqlite3-native-library:3.52.0 (pulled by sqlite3_flutter_libs 0.5.42).
+#    If requested by reviewers, plan a follow-up upgrade to package:sqlite3 v3.x native build hooks.
+# 3. For split-per-abi builds, each ABI needs its own unique versionCode matching
+#    abiMultiplier * 1000 + pubspec build number:
+#      armeabi-v7a: 1000 + c  (e.g. 1003 for 1.0.2+3)
+#      arm64-v8a:   2000 + c  (e.g. 2003 for 1.0.2+3)
+#      x86_64:      4000 + c  (e.g. 4003 for 1.0.2+3)
+
+Categories:
+  - Sports & Health
+License: GPL-3.0-only
+AuthorName: Mohammed Aljald (Violet Fox Studio)
+AuthorEmail: violetfoxasdf@gmail.com
+AuthorWebSite: https://pushmore-app.netlify.app
+SourceCode: https://github.com/Foxasdf/rafiqat-al-haml
+IssueTracker: https://github.com/Foxasdf/rafiqat-al-haml/issues
+Changelog: https://github.com/Foxasdf/rafiqat-al-haml/blob/main/CHANGELOG.md
+Liberapay: VioletFox
+Donate:
+  - https://www.patreon.com/c/pushmore
+  - https://buymeacoffee.com/pushmore
+  - https://ko-fi.com/pushmore
+
+AutoName: Pregnancy Companion
+
+RepoType: git
+Repo: https://github.com/Foxasdf/rafiqat-al-haml.git
+
+Builds:
+  - versionName: 1.0.2
+    versionCode: 1003
+    commit: v1.0.2
+    output: build/app/outputs/apk/release/app-armeabi-v7a-release-unsigned.apk
+    srclibs:
+      - flutter@3.32.8
+    rm:
+      - ios
+      - linux
+      - macos
+      - web
+      - windows
+    prebuild:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get --enforce-lockfile
+      - $$flutter$$/bin/flutter gen-l10n
+    scandelete:
+      - .pub-cache
+    build:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform=android-arm
+    ndk: 27.0.12077973
+
+  - versionName: 1.0.2
+    versionCode: 2003
+    commit: v1.0.2
+    output: build/app/outputs/apk/release/app-arm64-v8a-release-unsigned.apk
+    srclibs:
+      - flutter@3.32.8
+    rm:
+      - ios
+      - linux
+      - macos
+      - web
+      - windows
+    prebuild:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get --enforce-lockfile
+      - $$flutter$$/bin/flutter gen-l10n
+    scandelete:
+      - .pub-cache
+    build:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform=android-arm64
+    ndk: 27.0.12077973
+
+  - versionName: 1.0.2
+    versionCode: 4003
+    commit: v1.0.2
+    output: build/app/outputs/apk/release/app-x86_64-release-unsigned.apk
+    srclibs:
+      - flutter@3.32.8
+    rm:
+      - ios
+      - linux
+      - macos
+      - web
+      - windows
+    prebuild:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get --enforce-lockfile
+      - $$flutter$$/bin/flutter gen-l10n
+    scandelete:
+      - .pub-cache
+    build:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform=android-x64
+    ndk: 27.0.12077973
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
+VercodeOperation:
+  - '%c + 1000'
+  - '%c + 2000'
+  - '%c + 4000'
+CurrentVersion: 1.0.2
+CurrentVersionCode: 4003

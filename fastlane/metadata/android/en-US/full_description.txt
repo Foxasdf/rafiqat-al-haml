@@ -1,0 +1,33 @@
+Pregnancy Companion (رفيقة الحمل) is a calm, free, ad-free, 100% offline Android app offering week-by-week pregnancy workouts in English (LTR) and Arabic (RTL).
+
+No accounts, no ads, no analytics, no trackers, and no INTERNET permission in release builds.
+
+Key Features
+• Bilingual from First Launch: Choose English (LTR) or Arabic (RTL) on first startup and switch anytime under Profile & Settings. All exercises, safety notes, plan templates, and local reminders are fully localized.
+• Automatic Gestational Week Tracking: Calculates your pregnancy week and trimester locally using the 280-day Naegele rule (or pre-pregnancy mode) and advances automatically offline.
+• 75 Original Pregnancy-Safe Exercises: Complete English and Arabic libraries with step-by-step form cues, breathing cues, and safety tips.
+• Automatic Clinical Safety Filter: Excludes high-impact jumps, breath-holding (Valsalva), prone/deep abdominal twists, direct core flexion (week 13+), flat supine moves (week 16+), long overhead holds, and asymmetrical pelvic load when hip or pelvic discomfort is selected. Toggle "Show excluded" to see why any exercise is hidden.
+• Guided 2D Workout Player: Original parametric 2D maternal pose animations, offline WAV audio cues, gentle haptics, countdown ring, mid-workout intensity reduction, and a 1-tap Warning Signs sheet accessible everywhere.
+• Daily Pelvic Floor (Kegel) Trainer: Short 2–4 minute lift & release sessions tailored to beginner, balanced strength, and birth-preparation relaxation.
+• Calm Progress & Local Storage: Track weekly active minutes against a gentle 150-minute reference bar, adapt sessions to your energy and soreness, and keep everything stored locally on your device using SQLite (Drift).
+• Optional, Zero-Pressure Support: Every feature is free forever. Optional donation links appear on the Support screen and in a dismissible reminder only after 3+ completed workouts (30-day cooldown + permanent "Don't Remind Me Again" option).
+
+Privacy Guarantee
+Release APKs explicitly strip android.permission.INTERNET at build time. The app only requests:
+• VIBRATE (gentle haptic cues)
+• POST_NOTIFICATIONS (optional offline daily reminders)
+• RECEIVE_BOOT_COMPLETED (restores scheduled local reminders after reboot)
+• SCHEDULE_EXACT_ALARM (maxSdkVersion 32, reminder timing on older Android)
+
+External links (donations, GitHub, Push More, email) only open in your browser or mail app when you explicitly tap them.
+
+Medical Disclaimer
+This app provides general educational wellness guidance inspired by ACOG Committee Opinion 804, CSEP/SOGC 2019, GAQ-P, and RCOG recommendations. It is not a medical device and does not replace individualized advice from your OB-GYN or midwife. Stop immediately and seek medical care if you experience warning signs.
+
+Optional Developer Support
+• Liberapay: https://en.liberapay.com/VioletFox/
+• Patreon: https://www.patreon.com/c/pushmore
+• Buy Me a Coffee: https://buymeacoffee.com/pushmore
+• Ko-fi: https://ko-fi.com/pushmore
+
+Licensed under GNU GPLv3. Built by Mohammed Aljald (Violet Fox Studio).
