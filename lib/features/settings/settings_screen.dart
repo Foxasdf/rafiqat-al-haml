@@ -527,7 +527,7 @@ class SettingsScreen extends ConsumerWidget {
             child: Column(
               children: [
                 Text(
-                  '${l10n.appTitle} — 1.0.0',
+                  '${l10n.appTitle} — 1.0.1',
                   style: text.bodySmall,
                 ),
                 Text(l10n.offlineBadge, style: text.bodySmall),

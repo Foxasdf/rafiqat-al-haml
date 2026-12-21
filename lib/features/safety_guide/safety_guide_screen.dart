@@ -192,7 +192,7 @@ class SafetyGuideScreen extends ConsumerWidget {
                       onPressed: () => showLicensePage(
                         context: context,
                         applicationName: l10n.appTitle,
-                        applicationVersion: '1.0.0',
+                        applicationVersion: '1.0.1',
                       ),
                       icon: const Icon(Icons.article_outlined, size: 18),
                       label: Text(l10n.aboutLicensesBtn),

@@ -2,6 +2,14 @@
 
 All notable changes to **Pregnancy Companion / رفيقة الحمل** are documented here.
 
+## [1.0.1] - 2026-12-21
+
+### Added
+- **Custom Botanical App Icon:** Replaced the default Flutter template logo with an original maternal-wellness lotus sprout emblem matching the app's exact botanical palette (`#2E7257`, `#F9F6EE`, `#DCECE3`, terracotta clay accent).
+- **Android Adaptive & Round Icons:** Added full `mipmap-anydpi-v26/` adaptive icon resources (`ic_launcher.xml`, `ic_launcher_round.xml`, `@color/ic_launcher_background`, foreground layers across `mdpi`–`xxxhdpi`), legacy rounded-square and round PNG icons, and `android:roundIcon` support.
+- **Android 13+ Material You Monochrome Icon:** Added `ic_launcher_monochrome.png` across all densities so launchers with themed icons display a crisp monochrome lotus.
+- **Branding Assets:** Added `docs/branding/app-icon.png` (`512×512`) and `docs/branding/app-icon-rounded.png` (`256×256`) for the README hero and store listings.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

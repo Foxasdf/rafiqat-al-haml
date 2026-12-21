@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="docs/branding/app-icon-rounded.png" alt="Pregnancy Companion app icon" width="96" height="96"/>
+
 # Pregnancy Companion · رفيقة الحمل
 
 **Calm, safe, 100% offline pregnancy workouts in Arabic (RTL) and English (LTR).**  
 **تمارين حمل منزلية هادئة وآمنة، تعمل 100% دون إنترنت بالعربية والإنجليزية.**
 
-[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-2E7257?style=for-the-badge)](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest)
+[![Release v1.0.1](https://img.shields.io/badge/release-v1.0.1-2E7257?style=for-the-badge)](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-31463B?style=for-the-badge)](#download--install)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20العربية-C26C52?style=for-the-badge)](#features)
 [![Privacy](https://img.shields.io/badge/INTERNET%20permission-Removed-20543F?style=for-the-badge)](#privacy--zero-internet-proof)
@@ -71,7 +73,7 @@ Exercises are excluded **automatically** based on your current week and selected
 
 ## Privacy & Zero-`INTERNET` Proof
 
-All release APKs explicitly strip `android.permission.INTERNET` via [`android/app/src/release/AndroidManifest.xml`](android/app/src/release/AndroidManifest.xml) (`tools:node="remove"`). Verified with `aapt dump permissions` on all three `v1.0.0` release builds:
+All release APKs explicitly strip `android.permission.INTERNET` via [`android/app/src/release/AndroidManifest.xml`](android/app/src/release/AndroidManifest.xml) (`tools:node="remove"`). Verified with `aapt dump permissions` on all three `v1.0.1` release builds:
 
 - `android.permission.VIBRATE` — gentle haptic cues during workouts & Kegels
 - `android.permission.POST_NOTIFICATIONS` — optional offline local daily reminders
@@ -85,13 +87,13 @@ External donation, Push More, GitHub, and email links only open in your device's
 
 ## Download & Install
 
-Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [**Releases → v1.0.0**](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest):
+Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [**Releases → v1.0.1**](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest):
 
 | APK File | Best For | Size | SHA-256 |
 |---|---|---|---|
-| `app-arm64-v8a-release.apk` | Most modern Android phones (2018+) | 21.8 MB (`22,831,453` B) | `36DC489CC5AC0072704FF854EFC69F95972F3539383E42102804D80C003F820A` |
-| `app-armeabi-v7a-release.apk` | Older 32-bit Android phones | 19.6 MB (`20,601,543` B) | `A76364EEFA1A35FF6292FCD15AAF7334FEAC489DCB3D63F98A37ABE7BA1FA018` |
-| `app-x86_64-release.apk` | Emulators / x86_64 tablets | 22.9 MB (`24,018,212` B) | `C1A83691ADE9EA1186B16F0AE52B31F50B372387F00BA7834D4C19892D9F97FB` |
+| `app-arm64-v8a-release.apk` | Most modern Android phones (2018+) | 22.0 MB (`23,070,933` B) | `991FC644FCEC5283069606BD574BF7FB190611A541D4556328B12148A3C85D86` |
+| `app-armeabi-v7a-release.apk` | Older 32-bit Android phones | 19.9 MB (`20,841,023` B) | `ABF0DB5825465AF03E01CE98F540D699B04B0B738F98739B41C11F993A74B6C9` |
+| `app-x86_64-release.apk` | Emulators / x86_64 tablets | 23.1 MB (`24,257,692` B) | `F6431389B6A8898579BF33A8E7615340B653CEE6F6A5D603ED273858115277BD` |
 
 1. Download the matching `.apk` from the latest release.
 2. Open it on your Android device and allow *"Install unknown apps"* for your browser/file manager if prompted.
@@ -164,7 +166,9 @@ assets/
   animations/              # Original 2D poses & Lottie assets
   audio/                   # Offline WAV cues
   fonts/                   # Bundled Cairo font (SIL OFL)
-docs/screenshots/play-phone/
+docs/
+  branding/                # Custom botanical app icon (512px store & 256px rounded README)
+  screenshots/play-phone/
 lib/
   core/                    # Theme tokens, router, external links, reminders, audio, widgets
   data/                    # Drift SQLite schema v2, repositories, bundled asset loader

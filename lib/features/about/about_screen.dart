@@ -205,7 +205,7 @@ class AboutScreen extends StatelessWidget {
                   leading: Icon(Icons.info_outline_rounded, color: p.muted),
                   title: Text(l10n.aboutVersionLabel),
                   trailing: Text(
-                    '1.0.0',
+                    '1.0.1',
                     style: t.labelLarge?.copyWith(color: p.muted),
                   ),
                 ),
@@ -217,7 +217,7 @@ class AboutScreen extends StatelessWidget {
                   onTap: () => showLicensePage(
                     context: context,
                     applicationName: l10n.appTitle,
-                    applicationVersion: '1.0.0',
+                    applicationVersion: '1.0.1',
                   ),
                 ),
               ],
