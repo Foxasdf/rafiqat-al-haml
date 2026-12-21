@@ -1,0 +1,4 @@
+• First release signed with the permanent release keystore (one-time reinstall required from v1.0.0/v1.0.1).
+• Fixed split-per-ABI versionCodes (1003, 2003, 4003) and stripped Google Play's DEPENDENCY_INFO_BLOCK.
+• Added bilingual Fastlane store metadata, Obtainium config, and F-Droid/IzzyOnDroid publishing readiness.
+• Unsigned reproducible builds supported when signing credentials are absent.

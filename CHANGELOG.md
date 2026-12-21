@@ -2,6 +2,17 @@
 
 All notable changes to **Pregnancy Companion / رفيقة الحمل** are documented here.
 
+## [1.0.2] - 2026-12-21
+
+### Added
+- **Permanent Release Signing:** Release APKs are now signed with the permanent release keystore (replacing the earlier preview debug signature). Updating from `v1.0.0`/`v1.0.1` requires a one-time uninstall and reinstall.
+- **Store & Reproducible-Build Readiness:** Added bilingual Fastlane metadata (`fastlane/metadata/android/en-US/` and `ar/`), Obtainium configuration (`docs/obtainium.json`) with one-click badge, and F-Droid / IzzyOnDroid submission templates (`docs/publishing/`).
+- **Unsigned Reproducible Build Fallback:** `android/app/build.gradle.kts` reads `android/key.properties` or `KEYSTORE_*` environment variables and emits unsigned release APKs when absent (never falling back to the debug key).
+
+### Fixed
+- **Unique Split-ABI `versionCode`s:** Fixed Flutter 3.32.8's `--split-per-abi` `versionCodeOverride` bug so each architecture gets a distinct `versionCode` (`armeabi-v7a`: `1003`, `arm64-v8a`: `2003`, `x86_64`: `4003`).
+- **Removed `DEPENDENCY_INFO_BLOCK`:** Disabled Google Play's encrypted dependency metadata block (`dependenciesInfo { includeInApk = false; includeInBundle = false }`) for F-Droid and IzzyOnDroid compliance.
+
 ## [1.0.1] - 2026-12-21
 
 ### Added

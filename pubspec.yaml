@@ -1,7 +1,7 @@
 name: rafiqat_al_haml
 description: "رفيقة الحمل / Pregnancy Companion — Offline, ad-free pregnancy workout app in Arabic & English."
 publish_to: 'none'
-version: 1.0.1+2
+version: 1.0.2+3
 
 environment:
   sdk: ^3.8.1

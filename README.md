@@ -7,7 +7,7 @@
 **Calm, safe, 100% offline pregnancy workouts in Arabic (RTL) and English (LTR).**  
 **تمارين حمل منزلية هادئة وآمنة، تعمل 100% دون إنترنت بالعربية والإنجليزية.**
 
-[![Release v1.0.1](https://img.shields.io/badge/release-v1.0.1-2E7257?style=for-the-badge)](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest)
+[![Release v1.0.2](https://img.shields.io/badge/release-v1.0.2-2E7257?style=for-the-badge)](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-31463B?style=for-the-badge)](#download--install)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20العربية-C26C52?style=for-the-badge)](#features)
 [![Privacy](https://img.shields.io/badge/INTERNET%20permission-Removed-20543F?style=for-the-badge)](#privacy--zero-internet-proof)
@@ -73,7 +73,7 @@ Exercises are excluded **automatically** based on your current week and selected
 
 ## Privacy & Zero-`INTERNET` Proof
 
-All release APKs explicitly strip `android.permission.INTERNET` via [`android/app/src/release/AndroidManifest.xml`](android/app/src/release/AndroidManifest.xml) (`tools:node="remove"`). Verified with `aapt dump permissions` on all three `v1.0.1` release builds:
+All release APKs explicitly strip `android.permission.INTERNET` via [`android/app/src/release/AndroidManifest.xml`](android/app/src/release/AndroidManifest.xml) (`tools:node="remove"`). Verified with `aapt dump permissions` on all three `v1.0.2` release builds:
 
 - `android.permission.VIBRATE` — gentle haptic cues during workouts & Kegels
 - `android.permission.POST_NOTIFICATIONS` — optional offline local daily reminders
@@ -87,13 +87,15 @@ External donation, Push More, GitHub, and email links only open in your device's
 
 ## Download & Install
 
-Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [**Releases → v1.0.1**](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest):
+Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [**Releases → v1.0.2**](https://github.com/Foxasdf/rafiqat-al-haml/releases/latest):
 
-| APK File | Best For | Size | SHA-256 |
-|---|---|---|---|
-| `app-arm64-v8a-release.apk` | Most modern Android phones (2018+) | 22.0 MB (`23,070,933` B) | `991FC644FCEC5283069606BD574BF7FB190611A541D4556328B12148A3C85D86` |
-| `app-armeabi-v7a-release.apk` | Older 32-bit Android phones | 19.9 MB (`20,841,023` B) | `ABF0DB5825465AF03E01CE98F540D699B04B0B738F98739B41C11F993A74B6C9` |
-| `app-x86_64-release.apk` | Emulators / x86_64 tablets | 23.1 MB (`24,257,692` B) | `F6431389B6A8898579BF33A8E7615340B653CEE6F6A5D603ED273858115277BD` |
+| APK File | Best For | `versionCode` | Size | SHA-256 |
+|---|---|---|---|---|
+| `app-arm64-v8a-release.apk` | Most modern Android phones (2018+) | `2003` | 22.0 MB (`23,066,841` B) | `4DA12CB607B5CB6DE2C4538594B65A8E8CBD684DFBDF2C14F51A426D968001FC` |
+| `app-armeabi-v7a-release.apk` | Older 32-bit Android phones | `1003` | 19.9 MB (`20,836,931` B) | `CB2A51D95844F49ED1DDA0929A72DBEAD37254260E08EAFFA87172207077439D` |
+| `app-x86_64-release.apk` | Emulators / x86_64 tablets | `4003` | 23.1 MB (`24,253,600` B) | `A9CC1BF72ACB1E74674A609121A8FDA128D8C814A04ADB06935E2F4548352834` |
+
+Signing certificate SHA-256 fingerprint: `F9:1D:DF:10:7F:17:B3:85:E6:D3:48:12:13:9F:29:44:5D:9E:73:3B:09:CE:BE:A6:C9:35:A9:EC:0A:FC:B9:15`
 
 1. Download the matching `.apk` from the latest release.
 2. Open it on your Android device and allow *"Install unknown apps"* for your browser/file manager if prompted.
@@ -105,9 +107,9 @@ Grab the APK matching your Android device (Android 7.0 / API 24 or newer) from [
 
 You can also import [`docs/obtainium.json`](docs/obtainium.json) directly inside Obtainium — it enables automatic ABI matching (`app-*-release.apk`).
 
-> **F-Droid & IzzyOnDroid Status:** Fastlane metadata ([`fastlane/metadata/android/`](fastlane/metadata/android/)), `dependenciesInfo` stripping, unsigned reproducible build support, and submission drafts ([`docs/publishing/`](docs/publishing/)) are prepared in this repo. Listings on IzzyOnDroid and F-Droid are pending submission after the permanently signed `v1.0.2` release.
+> **F-Droid & IzzyOnDroid Status:** Fastlane metadata ([`fastlane/metadata/android/`](fastlane/metadata/android/)), `dependenciesInfo` stripping, unsigned reproducible build support, permanent release signing (`v1.0.2`), and submission drafts ([`docs/publishing/`](docs/publishing/)) are complete and ready for submission to IzzyOnDroid and F-Droid.
 >
-> *Note for existing `v1.0.0` / `v1.0.1` installs:* Early preview APKs were signed with the Android debug keystore. Updating to the upcoming `v1.0.2` release (signed with a permanent release key) will require a one-time uninstall and reinstall.
+> *Note for existing `v1.0.0` / `v1.0.1` installs:* Those early preview APKs were signed with the Android debug keystore. Updating to `v1.0.2` (signed with the permanent release key) requires a one-time uninstall and reinstall.
 
 ---
 
